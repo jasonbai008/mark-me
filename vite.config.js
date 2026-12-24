@@ -7,7 +7,7 @@ import AutoImport from "unplugin-auto-import/vite";
 // https://vitejs.dev/config/
 export default defineConfig({
   // Base public path when served in production. Note the path should start and end with /.
-  base: "",
+  base: process.env.CF_PAGES ? "/" : "/mark-me/",
   plugins: [
     vue(),
     AutoImport({
